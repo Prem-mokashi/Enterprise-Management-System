@@ -1,0 +1,158 @@
+#td4Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td5Table1 {
+	font-size: 18px;
+	/*padding-bottom: 10px;*/
+}
+
+#td6Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#txtNameofBuildingPrint, #txtNoOfLiftsPrint, #txtTypeOfLiftPrint, #txtNoOfFloorsPrint, #txtContractPeriodPrint,
+#txtCusNamePrint, #txtAreaPrint, #txtCityPrint, #txtAMCChargePrint, #txtTotalLiftsPrint, #txtYearsMaintenancePrint, #txtTotalAmountPrint,
+#txtSGSTPrint, #txtCGSTPrint, #txtTotalGrossPrint, #txtTypeOfLiftPrint1 {
+	border: none;
+	font-size: 18px;
+	padding-left: 1px;
+}
+
+#txtSubPrint {
+	position: relative;
+	/*right: 10px;*/
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+	width: 750px;
+}
+
+
+#td1Table1 {
+	font-size: 18px;
+	position: relative;
+	padding-top: 10px;
+	padding-left: 400px;
+	padding-bottom: 10px;
+}
+
+#tdTable1 {
+	font-size: 18px;
+}
+
+#thankingTd {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#customerSig {
+	/*padding-bottom: 100px;*/
+	position: relative;
+	padding-left: 600px;
+	bottom: 32px;
+	font-size: 18px;
+	padding-bottom: 100px;
+}
+
+#td7Table1, #td8Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td9Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td10Table1 {
+	font-size: 18px;
+	padding-bottom: 120px;
+}
+
+#td1Table2 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td1Table4 {
+	font-size: 18px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+#td2Table4 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td3Table4 {
+	font-size: 18px;
+	padding-bottom: 10px;
+	position: relative;
+	padding-left: 550px;
+}
+
+#td4Table4 {
+	font-size: 18px;
+	padding-bottom: 50px;
+	position: relative;
+	padding-left: 570px;
+	bottom: 10px;
+}
+
+#td1Table3 {
+	font-size: 18px;
+
+}
+
+#txtDatePrint {
+	font-size: 18px;
+	border: none;
+	/*padding-top: 10px;*/
+	/*padding-left: 400px;*/
+	/*padding-bottom: 10px;*/
+}
+
+.table-text {
+	font-size: 18px;
+	border: none;
+}
+
+.table-text1 {
+	font-size: 18px;
+	border: none;
+}
+
+#td1Table5 {
+	font-size: 18px;
+}
+
+#td2Table5 {
+	padding-bottom: 80px;
+}
+
+#td5Table4 {
+	font-size: 18px;
+	padding-bottom: 350px;
+}
+
+#td6Table4 {
+	padding-bottom: 100px;
+}
+
+#td1Table7 {
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+#tdDearSir {
+	font-size: 18px;
+	padding-bottom: 10px;
+}

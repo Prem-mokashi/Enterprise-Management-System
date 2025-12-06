@@ -1,0 +1,178 @@
+
+	#txtNameOfPage, #printTable1, #printTable2, #printTable3, #printTable4, #printTable5, #printTable6 {
+		border-collapse: collapse;
+	}
+
+     #tdPrintTable1 {
+          border: none;
+          font-size: 10px;
+          border-bottom: none;
+     }
+
+     #tdPrintTable1Head {
+          border-top: none;
+          border-bottom: none;
+          font-weight: 900;
+          font-size: 25px;
+     }
+
+     #tdPrintTable1Dealer {
+          border-top: none;
+          font-size: 15px;
+     }
+
+     #tdPrintTable1Add {
+          border:none;
+          font-size: 15px;
+     }
+
+     #tdtxtPrintTable1 {
+          border-top: none;
+          border-bottom: none;
+          text-align: center;
+     }
+
+     #tdtxtPrintTable1Tax {
+          border-top: none;
+          border-bottom: none;
+          text-align: center;
+          text-decoration: underline;
+     }
+
+     #tdPrintTableName1, #tdPrintTableMobile1{
+          border-bottom: none;
+     }
+
+     #tdPrintTableName1, #tdPrintTableMobile1, #tdPrintTableAddress1 {
+
+          border-top: hidden;
+
+     }
+
+     #tdPrintDate {
+          border-top: hidden;
+     }
+
+     .input-val {
+          border: none;
+          font-size: 11px;
+          text-align: center;
+     }
+
+     .input-val3 {
+        border: none;
+        font-size: 11px;
+        text-align: left;
+        padding-left: 2px;
+     }
+
+     #printHead {
+      text-align: center !important;
+     }
+
+     #printHead1 {
+      text-align: center !important;
+     }
+
+     .input-val-total {
+        font-size: 11px;
+        text-align: right !important;
+        border: none;
+     }
+
+     .input-val1 {
+          border: none;
+     }
+
+     #td1printTable4 {
+      font-size: 10px;
+      padding-left: 5px;
+     }
+
+     .input-val2 {
+        border: none;
+        text-align: right;
+     }
+
+     #tdPrintTableSlno2, #tdPrintTablePart2, #tdPrintTableHSN2, #tdPrintTableQTY2, #tdPrintTableSqft2, #tdPrintTableRate2,
+     #tdPrintTableAmount2 {
+          border-top: none;
+          border-bottom: none;
+
+     }
+
+     #trPrintTable2, #trPrintTable3 {
+          border-top: hidden;
+     }
+
+     #td1printTable5 {
+          font-size: 10px;
+          padding-left: 5px;
+     }
+
+  #spanReceive {
+     position: relative;
+     top: 25px;
+  }
+
+  #td2printTable5 {
+     text-align: center;
+  }
+
+  #td3printTable5 {
+     text-align: center;
+  }
+  #spanName {
+     position: relative;
+     bottom: 15px;
+  }
+
+  #spanAuth {
+     position: relative;
+     top: 30px;
+     right: 50px;
+  }
+
+  #printTable4, #printTable5, #printTable6 {
+     border-top: hidden;
+  }
+
+  #txtPrintRsWords {
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  #seal_image {
+    position: relative;
+    /*margin-left: 50px;*/
+    /*bottom: 20px;*/
+    height: 80px;
+    width: 100px;
+
+  }
+
+  .tdCommonCenter {
+    text-align:  center !important;
+  }
+
+ .tableRowsHead {
+  /*border-top: hidden;*/
+  border-bottom: hidden;
+}
+
+.tableRows {
+  border-top: hidden;
+  border-bottom: hidden;
+}
+
+.tdParticular {
+  padding-left: 5px;
+}
+
+#tdTotalValues1{
+     /*border-left: 1px solid black !important;*/
+}
+
+#tableRows1 {
+
+}

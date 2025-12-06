@@ -1,0 +1,81 @@
+#txtOrderNoPrint {
+	font-size: 18px;
+	border: none;
+}
+
+#txtDatePrint {
+	font-size: 18px;
+	border: none;
+}
+
+#tdTable1, #td3Table2 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#txtCusNamePrint, #txtAreaPrint, #txtCityPrint {
+	font-size: 18px;
+	border: none;
+}
+
+#tdTable2 {
+	font-size: 18px;
+	padding-top: 10px;
+}
+
+#txtSubPrint {
+	position: relative;
+	/*right: 10px;*/
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+	width: 750px;
+}
+
+#txtBody1Print {
+	position: relative;
+	/*right: 10px;*/
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+	width: 750px;
+}
+
+#txtBody2Print {
+	position: relative;
+	/*right: 10px;*/
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+	width: 750px;
+}
+
+#thankingTd {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#thankingTd {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#customerSig {
+	padding-bottom: 100px;
+	position: relative;
+	padding-left: 600px;
+	bottom: 30px;
+	font-size: 18px;
+}

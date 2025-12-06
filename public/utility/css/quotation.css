@@ -1,0 +1,288 @@
+
+#tdPrintTable2Body1, #tdSubject, #toAddress, #tdBodyStart, #tdPrintTable2Body2, #tdPrintTable2Body3,
+#tdPrintTable2Body4, #tdPrintTable2Body5, #tdPrintTable2Body6, #tdPrintTable2Body8, 
+#tdPrintTable2Body9, #tdPrintTable2Body10 {
+	padding-bottom: 10px;
+	font-size: 18px;
+	text-align: justify;
+	/*line-height: 15px;*/
+}
+
+#tdPrintOrderDate {
+	padding-bottom: 10px;
+	font-size: 18px;
+	text-align: right;
+}
+
+#tdPrintTable2Body7 {
+	font-size: 18px;
+	text-align: justify;
+	padding-bottom: 10px;
+}
+
+#tdPrintOrderNo {
+	font-size: 18px;
+
+}
+
+#tdPrintTable2Body11 {
+	padding-bottom: 20px;
+	font-size: 18px;
+}
+
+#tdPrintTable3Body1, #tdPrintTable3Body2, #tdPrintTable3Body3, #tdPrintTable3Body4, #tdPrintTable3Body5, 
+#tdPrintTable3Body6, #tdPrintTable3Body7, #tdPrintTable3Body8, #tdPrintTable3Body9, #tdProduct  {
+	padding-bottom: 10px;
+	font-size: 18px;
+	text-align: justify;
+}
+
+#tdPrintTable3Body9 {
+	padding-bottom: 150px;
+}
+
+#tableProductDescLastRow {
+	padding-bottom: 150px;
+}
+
+#tdProductDescName {
+	font-size: 18px;
+}
+
+#tdPrintTable5Body1, #tdPrintTable5Body3 {
+	padding-bottom: 10px;
+	text-align: justify;
+	font-size: 18px;
+}
+
+#tdPrintTable5Body5 {
+	text-decoration: underline;
+	font-size: 18px;
+}
+
+#tdPrintTable5Body6 {
+	/*margin-left: 0px;*/
+	position: relative;
+	/*right: 40px;*/
+	text-decoration: underline;
+}
+
+#tdPrintTable4Border {
+	/*font-size: 18px;*/
+}
+
+#tdPrintTable5Body4 {
+	font-size: 18px;
+}
+
+#olPrintTable5Body1, #tdPrintTable5Body2 {
+	font-size: 18px;
+	text-align: justify;
+}
+
+#tdPrintTable6Body1 {
+	font-size: 18px;
+	/*padding-bottom: 8px;*/
+}
+
+#tdPrintTable6Body2 {
+	font-size: 18px;
+	padding-bottom: 8px;
+}
+
+#tdPrintTable9Body1, #tdPrintTable9Body2, #tdPrintTable9Body3, #tdPrintTable9Body4 {
+	font-size: 18px;
+}
+
+#txtSubject {
+	/*border: hidden;*/
+}
+
+#tdPrintTable9Body4 {
+	font-size: 18px;
+}
+
+#tdPrintTable9Body5 {
+	font-size: 18px;
+}
+
+#tdPrintTable9Body6 {
+	font-size: 18px;
+}
+
+#tdPrintTable19Body1 {
+	font-size: 18px;
+}
+
+#tdPrintTable10Border {
+	font-size: 18px;
+	/*padding-bottom: 10px;*/
+}
+
+#tdPrintTable11Body2 {
+	font-size: 18px;
+	/*padding-bottom: 10px;*/
+}
+
+#tdPrintTable11Body3 {
+	font-size: 18px;
+}
+
+#tdPrintTable11Body1 {
+	font-size: 18px;
+	padding-top: 10px;
+}
+
+#tdPrintTable13Body1 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 15px;
+	text-align: justify;
+}
+
+#tdPrintTable13Body3 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 15px;
+	text-align: justify;
+}
+
+#tdPrintTable13Body5 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 15px;
+	text-align: justify;
+	padding-bottom: 5px;
+}
+
+#tdPrintTable20Body2 {
+	position: relative;
+	font-size: 18px;
+	padding-left: 15px;
+	text-align: justify;
+}
+
+#tdPrintTable13Body2, #tdPrintTable13Body4, #tdPrintTable20Body1 {
+	font-size: 18px;
+}
+
+#tdPrintTable15Body1 {
+	font-size: 18px;
+	padding-top: 10px;
+	/*padding-bottom: 10px;*/
+}
+
+#tdPrintTable15Body3 {
+	font-size: 18px;
+	text-align: justify;
+	position: relative;
+	padding-left: 15px;
+}
+
+#tdPrintTable15Body4 {
+	font-size: 18px;
+}
+
+#tdPrintTable15Body5, #tdPrintTable15Body7 {
+	font-size: 18px;
+	text-align: justify;
+	position: relative;
+	padding-left: 15px;
+}
+
+#tdPrintTable15Body6, #tdPrintTable21Body1 {
+	font-size: 18px;
+	text-align: justify;
+}
+
+#tdPrintTable15Body2, #tdPrintTable21Body3, #tdPrintTable21Body5, #tdPrintTable21Body7, #tdPrintTable21Body9, #tdPrintTable21Body11,
+#tdPrintTable21Body13, #tdPrintTable21Body17, #tdPrintTable21Body19, #tdPrintTable21Body21, #tdPrintTable21Body23, 
+#tdPrintTable21Body25, #tdPrintTable21Body27, #tdPrintTable21Body29, #tdPrintTable21Body31 {
+	font-size: 18px;
+}
+
+#tdPrintTable21Body2, #tdPrintTable21Body4, #tdPrintTable21Body6, #tdPrintTable21Body8, #tdPrintTable21Body10, #tdPrintTable21Body12,
+ #tdPrintTable21Body20, #tdPrintTable21Body15, #tdPrintTable21Body22, #tdPrintTable21Body24,
+ #tdPrintTable21Body28, #tdPrintTable21Body30, #tdPrintTable21Body32  {
+	position: relative;
+	font-size: 18px;
+	text-align: justify;
+	padding-left: 15px;
+
+}
+
+#tdPrintTable21Body26 {
+	position: relative;
+	font-size: 18px;
+	text-align: justify;
+	padding-left: 15px;
+	padding-bottom: 15px;
+}
+
+#tdPrintTable21Body16, #tdPrintTable21Body18 {
+	font-size: 18px;
+	text-align: justify;
+}
+
+#tdPrintTable21Body14 {
+	font-size: 18px;
+}
+
+#tdPrintTable22Body1 {
+	position: relative;
+	font-size: 18px;
+	text-align: justify;
+	padding-left: 15px;
+}
+
+.text-box {
+	border: none;
+	border-color: white;
+	/*font-size: 20px;*/
+	position: relative;
+	padding-left: 4px;
+}
+
+#txtSSHead, #txtMSHead {
+	font-size: 18px;
+}
+
+#txtSubjectPrint {
+	position: relative;
+	right: 10px;
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+}
+
+#lastRowThanking {
+	position: relative;
+	text-decoration: underline;
+	padding-left: 600px;
+}
+
+#lastRowThankingCompanyName {
+	position: relative;
+	padding-left: 620px;
+}
+
+#txtSitePermanentAddress {
+	position: relative;
+	width: 600px;
+	resize: none;
+	border: none;
+}
+
+#txtTotalMaterialValuePrint, #txtTotalMaterialGSTPrint,
+#txtTransportationValuePrint, #txtTransportationGSTValuePrint, #txtInstallationTestingPrint, #txtGrandTotalPrint {
+	border: none;
+	text-align: center;
+}
+
+#txtToCustomerNamePrint, #txtToAreaPrint, #txtToCityPrint {
+	font-size: 18px;
+}

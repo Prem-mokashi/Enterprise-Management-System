@@ -1,0 +1,351 @@
+
+	#txtNameOfPage, #printTable1, #printTable2, #printTable3, #printTable4, #printTable5 {
+		border-collapse: collapse;
+	}
+
+     #printTable2 {
+          width: 100%;
+     }
+
+	#td21-table1, #td31-table1, #td41-table1, #td51-table1, #td61-table1, #td71-table1, #td81-table1 {
+		border: none;
+	}
+	
+	#td11-table1, #td12-table1, #td13-table1, #td32-table1, #td33-table1, #td52-table1, #td53-table1, #td72-table1, #td73-table1{
+		border-bottom: none;
+	}
+
+	#td22-table1, #td23-table1, #td42-table1, #td43-table1, #td62-table1, #td63-table1, #td82-table1, #td83-table1 {
+		border-top: none;
+	}
+
+
+     /*buyer*/
+
+     #td101-table1, #td111-table1, #td121-table1, #td131-table1, #td141-table1, #td151-table1 {
+    	     border:none;
+     }
+
+     #td91-table1 {
+    	     border-bottom: none;
+     }
+
+    #td92-table1, #td93-table1, #td112-table1, #td113-table1 {
+    	border-bottom: none;
+    }
+
+    #td102-table1, #td103-table1, #td122-table1, #td123-table1 {
+    	border-top: none;
+    }
+
+     #td132-table1, #td133-table1, #td152-table1, #td153-table1 {
+     	border-bottom: none; border-right: none;
+     }
+
+     #td142-table1, #td132-table1 {
+     	border-top: none; border-bottom: none; border-right: none;
+     }
+
+     #td143-table1, #td133-table1 {
+     	border-top: none; border-bottom: none; border-left: none;
+     }
+
+     #td152-table1 {
+     	border-top: none; border-right: none; border-right: none;
+     }
+
+     #td153-table1 {
+     	border-top: none; border-right: none; border-left: none;
+     }
+
+     #txtSLNOTop, #txtDescTop, #txtHSNTop, #txtQTYTop, #txtRateTop, #txtPerTop, #txtAmountTop {
+     	border-top: none; border-bottom: none;
+     }
+
+     #txtSLNOBot, #txtDescBot, #txtHSNBot, #txtQTYBot, #txtRateBot, #txtPerBot, #txtAmountBot {
+     	border-bottom: none;
+     }
+
+     #txtDesc {
+     	margin-left: 200px;
+     	text-align: right;
+     }
+
+     #txtAmountIn, #txtWord {
+     	border-left: 0.1px solid black;
+     	border-right: 0.1px solid black;
+          /*width: 800px;*/
+     }
+
+     #txtWord {
+     	font-weight: bold;
+          width: 500px;
+     }
+
+     #txtCentralTax, #txtStateTax {
+     	border-right: none;
+     }
+
+     #txtCentralTax1, #txtStateTax1 {
+     	border-left: none;
+     }
+
+     #txtCompInv {
+     	font-size: 13px;
+     }
+
+     #txtMainDec {
+     	text-decoration: underline;
+     	font-size: 10px;
+     }
+
+     #txtDeclare, #txtDeclare1 {
+     	font-size: 11px;
+     }
+
+     #txtSubject {
+     	font-size: 10px;
+     }
+
+     #txtTaxAmount-table4, #txtWord-table4 {
+     	border-top: none;
+     }
+
+     #txtTaxAmount-table4, #txtWord-table4 {
+     	border-bottom: none;
+     }
+
+     #txtTaxAmount-table4 {
+     	border-top: hidden; border-bottom: hidden; border-right: none;
+     }
+
+     #txtTaxWord {
+     	border-left: none; border-bottom: hidden; border-top: hidden;
+     }
+
+     #txtEmpty1-table5 {
+     	border-top: hidden; border-bottom: none; border-right: none;
+     }
+
+     #txtEmpty2-table5 {
+     	border: none; border-top: hidden;
+     }
+
+     #txtEmpty3-table5 {
+     	border-top: hidden; border-bottom: none; border-left: none;
+     }
+
+     #txtEmpty4-table5 {
+     	border-top: none; border-bottom: none; border-right: none;
+     }
+
+     #txtEmpty5-table5 {
+     	border: none;
+     }
+
+     #txtEmpty6-table5 {
+     	border-top: none; border-bottom: none; border-left: none;
+     }
+
+     #txtEmpty61-table5 {
+     	border-top: none; border-bottom: none; border-right: none;
+     }
+
+     #txtEmpty62-table5 {
+     	border: none;
+     }
+
+     #txtEmpty63-table5 {
+     	border-top: none; border-bottom: none; border-left: none;
+     }
+
+     #txtMainDec {
+     	border-top: none; border-bottom: none; border-right: none;
+     }
+
+     #txtEmpty7-table5 {
+     	border: none;
+     }
+
+     #txtEmpty8-table5 {
+     	border-top: none; border-bottom: none; border-left: none;
+     }
+
+     #txtDeclare {
+     	border-top: none; border-bottom: none; border-right: none;
+     }
+
+     #txtEmpty9-table5 {
+     	border-right: none; border-bottom: none;
+     }
+
+     #txtInfysky-table5 {
+     	border-bottom: none; border-left: none;
+     }
+
+     #txtDeclare1 {
+     	border-top: none; border-right: none;
+     }
+
+     #txtEmpty10-table5 {
+     	border-right: none; border-top: none;
+     }
+
+     #txtAuthorised-table5 {
+     	border-top: none; border-left: none;
+     }
+
+     #txtEmpty11-table5 {
+     	border-bottom: hidden; border-right: hidden; border-left: hidden;
+     }
+
+     #txtSubject {
+     	border:none; border-bottom: hidden;
+     }
+
+     #txtEmpty12-table5 {
+     	border-bottom: hidden; border-right: hidden; border-left: hidden;
+     }
+
+     #td21-table1 {
+          position: relative;
+          height: 25px;
+     }
+
+     #txtUniqueNoPrint, #txtSupplierRefPrint {
+          text-align: left;
+     }
+
+     /*input box values*/
+     #txtNamePrint, #txtMobilePrint, #txtGSTINPrint, #txtAddressPrint, #txtAddressPrint1, #txtUniqueNoPrint, #txtDatePrint, #txtSupplierRefPrint,
+     #txtAmountCGSTPrint, #txtAmountSGSTPrint, #txtAmountCGSTPrint1, #txtAmountSGSTPrint1, #txtTaxableValue, #txtTaxableValue1,
+      #txtTotalTaxAmount, #txtTotalTaxAmount1, #txtTotalAmount {
+          border:none;
+     }
+
+     #txtAmountCGSTPrint1, #txtAmountSGSTPrint1, #txtTotalTaxAmount1, #txtTaxableValue1, #txtTotalAmount {
+          font-weight: bold;
+     }
+
+     #txtCentralTax1, #txtStateTax1 {
+          text-align: left;
+     }
+
+     #txtCentralTax, #txtStateTax {
+          text-align: right;
+     }
+
+     #txtEmpty2-table3, #txtTaxableValue, #txtTaxableValue1, #txtTotalAmount {
+          text-align: center;
+     }
+
+     #txtSlNoPrint1, #txtHSNPrint1, #txtQTYPrint1, #txtRatePrint1, #txtPerPrint1, #txtAmountPrint1, #txtSlNoPrint2, #txtHSNPrint2, #txtQTYPrint2, #txtRatePrint2, #txtPerPrint2, #txtAmountPrint2,
+     #txtSlNoPrint3, #txtHSNPrint3, #txtQTYPrint3, #txtRatePrint3, #txtPerPrint3, #txtAmountPrint3, #txtSlNoPrint4, #txtHSNPrint4, #txtQTYPrint4, #txtRatePrint4, #txtPerPrint4, #txtAmountPrint4, 
+     #txtSlNoPrint5, #txtHSNPrint5, #txtQTYPrint5, #txtRatePrint5, #txtPerPrint5, #txtAmountPrint5, #txtSlNoPrint6, #txtHSNPrint6, #txtQTYPrint6, #txtRatePrint6, #txtPerPrint6, #txtAmountPrint6,
+     #txtSlNoPrint7, #txtHSNPrint7, #txtQTYPrint7, #txtRatePrint7, #txtPerPrint7, #txtAmountPrint7, #txtSlNoPrint8, #txtHSNPrint8, #txtQTYPrint8, #txtRatePrint8, #txtPerPrint8, #txtAmountPrint8,
+     #txtSlNoPrint9, #txtHSNPrint9, #txtQTYPrint9, #txtRatePrint9, #txtPerPrint9, #txtAmountPrint9, #txtSlNoPrint10, #txtHSNPrint10, #txtQTYPrint10, #txtRatePrint10, #txtPerPrint10, #txtAmountPrint10, 
+     #txtSlNoPrint11, #txtHSNPrint11, #txtQTYPrint11, #txtRatePrint11, #txtPerPrint11, #txtAmountPrint11, #txtSlNoPrint12, #txtHSNPrint12, #txtQTYPrint12, #txtRatePrint12, #txtPerPrint12, #txtAmountPrint12, 
+     #txtSlNoPrint13, #txtHSNPrint13, #txtQTYPrint13, #txtRatePrint13, #txtPerPrint13, #txtAmountPrint13, #txtSlNoPrint14, #txtHSNPrint14, #txtQTYPrint14, #txtRatePrint14, #txtPerPrint14, #txtAmountPrint14, 
+     #txtSlNoPrint15, #txtHSNPrint15, #txtQTYPrint15, #txtRatePrint15, #txtPerPrint15, #txtAmountPrint15, #txtSlNoPrint16, #txtHSNPrint16, #txtQTYPrint16, #txtRatePrint16, #txtPerPrint16, #txtAmountPrint16, 
+     #txtSlNoPrint17, #txtHSNPrint17, #txtQTYPrint17, #txtRatePrint17, #txtPerPrint17, #txtAmountPrint17, #txtTotalQTYPrint {
+          border: none;
+          text-align: center;
+          font-weight: bold;
+     }
+
+     #txtDescPrint1, #txtDescPrint2, #txtDescPrint3, #txtDescPrint4, #txtDescPrint5, #txtDescPrint6, #txtDescPrint7, #txtDescPrint8, 
+     #txtDescPrint9, #txtDescPrint10, #txtDescPrint11, #txtDescPrint12, #txtDescPrint13, #txtDescPrint14, #txtDescPrint15, #txtDescPrint16, #txtDescPrint17 {
+          border: none;
+          font-weight: bold;
+     }
+
+     #txtTaxableTextPrint, #txtTotalTaxTextPrint {
+          border-bottom: none;
+     }
+
+     #txtEmpty2-table3, #txtTotalTaxTextPrint1 {
+          border-top: none;
+     }
+
+     #txtHeader, #txtHeaderReciept, #textTaxInvoice {
+          border: hidden;
+     }
+
+     #txtHeaderReciept {
+          text-align: right;
+
+     }
+
+     #textTaxInvoice, #txtTaxWord1 {
+          font-weight: bold;
+     }
+
+     #txtTaxWord1 {
+          /*border: hidden;*/
+          border-left: none;
+          border-bottom: hidden;
+          border-top: hidden;
+     }
+
+     #txtEmpty61-table5 {
+          font-size: 11px;
+     }
+
+     #txtEmpty1-table5, #txtEmpty2-table5, #txtEmpty3-table5, #txtEmpty4-table5, #txtEmpty5-table5, #txtEmpty6-table5 {
+          font-size: 11px;
+     }
+
+     #txtBeneficiaryNamePrint, #txtAccountNoPrint, #txtIFSCCodePrint {
+          border: none;
+          font-size: 9px;
+     }
+
+     #thHead {
+          text-align: center;
+     }
+
+     #txtTaxableIGSTValue, #txtAmountIGSTPrint, #txtTotalIGSTTaxAmount, #txtTaxableIGSTValue1, #txtAmountIGSTPrint1, #txtTotalIGSTTaxAmount1 {
+          border: none;
+          text-align: center;
+     }
+
+     #txtTaxableIGSTTextPrint {
+          border-bottom: hidden;
+          text-align: center;
+     }
+
+     #txtIGSTTax {
+          border-bottom: hidden;
+          text-align: center;
+     }
+
+     #txtIGSTTax1 {
+          text-align: center;
+          border-bottom: hidden;
+     }
+
+     #txtCenRate-table3, #txtCenAmount-table3, #txtTotalTaxTextPrint1, #txtTax91 {
+          text-align: center;
+     }
+
+
+     #txtTotalIGSTTaxTextPrint {
+          text-align: center;
+          border-bottom: hidden;
+     }
+
+     #txtTaxableTextPrint {
+          text-align: center;
+     }
+
+     #txtAmountCGSTPrint, #txtAmountSGSTPrint, #txtTotalTaxAmount, #txtAmountCGSTPrint1, #txtAmountSGSTPrint1, #txtTotalTaxAmount1 {
+          text-align: center;
+     }
+
+     #txtTotalTaxTextPrint {
+          text-align: center;
+     }
+
+     #txtStateRate-table3, #txtStateAmount-table3 {
+          text-align: center;
+     }

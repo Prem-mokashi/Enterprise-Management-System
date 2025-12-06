@@ -1,0 +1,1 @@
+var lclAppKey = "hrAdlecumdPEQz02lnEtApMvbrG64GLOI9gUatH/UHQ=";

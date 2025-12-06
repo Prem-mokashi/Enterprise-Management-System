@@ -1,0 +1,122 @@
+#td4Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td5Table1 {
+	font-size: 18px;
+	/*padding-bottom: 10px;*/
+}
+
+#td6Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#txtSubPrint {
+	position: relative;
+	/*right: 10px;*/
+	font-size: 18px;
+	border: none;
+	border: hidden;
+	border-color: white;
+	resize: none;
+	font-weight: bold;
+	text-align: justify;
+	width: 750px;
+}
+
+#txtNameofBuildingPrint, #txtNoOfLiftsPrint, #txtTypeOfLiftPrint, #txtNoOfFloorsPrint, #txtContractPeriodPrint,
+#txtCusNamePrint, #txtAreaPrint, #txtCityPrint, #txtAMCChargePrint, #txtTotalLiftsPrint, #txtYearsMaintenancePrint, #txtTotalAmountPrint,
+#txtSGSTPrint, #txtCGSTPrint, #txtTotalGrossPrint, #txtEmailIDPrint, #txtMobileNoPrint {
+	border: none;
+	font-size: 18px;
+	padding-left: 1px;
+}
+
+#td1Table1 {
+	font-size: 18px;
+	position: relative;
+	padding-top: 10px;
+	padding-left: 520px;
+	padding-bottom: 10px;
+}
+
+#tdTable1 {
+	font-size: 18px;
+}
+
+#thankingTd {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#customerSig {
+	/*padding-bottom: 100px;*/
+	position: relative;
+	padding-left: 600px;
+	bottom: 32px;
+	font-size: 18px;
+	padding-bottom: 100px;
+}
+
+#td7Table1, #td8Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td9Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td10Table1 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td1Table2 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td1Table4 {
+	font-size: 18px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+#td2Table4 {
+	font-size: 18px;
+	padding-bottom: 100px;
+}
+
+#td3Table4 {
+	font-size: 18px;
+	padding-bottom: 10px;
+}
+
+#td4Table4 {
+	font-size: 18px;
+	padding-bottom: 400px;
+}
+
+#td1Table3 {
+	font-size: 18px;
+
+}
+
+#td6Table1 {
+	padding-bottom: 10px;
+	font-size: 18px;
+}
+
+#txtDatePrint {
+	border: none;
+	font-size: 18px;
+}
+
+#tdDearSir {
+	font-size: 18px;
+	padding-bottom: 10px;
+}

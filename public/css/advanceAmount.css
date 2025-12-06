@@ -1,0 +1,167 @@
+#td1Table1 {
+	position: relative;
+	padding-left: 220px;
+	font-size: 18px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+#txtOrderNoPrint {
+	font-size: 18px;
+}
+
+#txtDatePrint {
+	font-size: 18px;
+	position: relative;
+	padding-left: 10px;
+}
+
+#td1Table2, #td1Table7, #td2Table7, #td3Table7, #td4Table7, #td1Table9 {
+	font-size: 18px;
+}
+
+#printTable6 {
+	font-size: 18px;
+}
+
+#td2Table2 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 100px;
+}
+
+#td3Table2 {
+	/*border: 0.1px solid black;*/
+	/*padding: 5px;*/
+	font-size: 18px;
+	background: grey;
+	border-bottom-right-radius: 35px;
+}
+
+#txtOrderNoPrint {
+	border: none;
+}
+
+#txtDatePrint {
+	border: none;
+}
+
+#txtReceipt {
+	position: relative;
+	padding-left: 10px;
+	padding-right: 10px;
+	background: grey;
+
+}
+
+#td1Table3 {
+	font-size: 18px;
+
+	padding-top: 15px;
+}
+
+#txtCusNamePrint {
+	font-size: 18px;
+	outline: 0;
+	border-width: 0 0 1px;
+	border-color: black;
+	/*text-align: center;*/
+
+}
+
+#txtSumRupeesPrint {
+	font-size: 16px;
+	outline: 0;
+	border-width: 0 0 1px;
+	border-color: black;
+	/*text-align: center;*/
+}
+
+#td2Table3{
+	font-size: 18px;
+	padding-top: 10px;
+}
+
+#td3Table3 {
+	font-size: 18px;
+	padding-top: 10px;
+	padding-bottom: 20px;
+}
+
+#txtTowardsPrint {
+	font-size: 18px;
+	outline: 0;
+	border-width: 0 0 1px;
+	border-color: black;
+	/*text-align: center;*/
+}
+
+#td1Table4 {
+	font-size: 18px;
+	padding-top: 10px;
+}
+
+#txtAdvanceAmountPrint, #txtTotalContractAmountPrint, #txtPaidAmountPrint {
+	font-size: 18px;
+	border: none;
+}
+
+#td2Table4 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 10px;
+	padding-top: 88px;
+	padding-bottom: 20px;
+
+}
+
+#td3Table4 {
+	font-size: 18px;
+	position: relative;
+	padding-left: 280px;
+	padding-top: 80px;
+	padding-bottom: 20px;
+
+}
+
+#printTable4 {
+	padding-bottom: 15px;
+}
+
+#td1Table5 {
+	position: relative;
+	font-size: 18px;
+	padding-bottom: 10px;
+	padding-top: 10px;
+
+}
+
+#txtBalanceAmountPrint {
+	font-size: 18px;
+	border: none;
+}
+
+#txtOrderNoPrint1 {
+	font-size: 18px;
+	border: none;
+}
+
+#txtDatePrint1 {
+	font-size: 18px;
+	border: none;
+}
+
+#txtCusNamePrintAll {
+	font-size: 18px;
+	border: none;
+}
+
+#td2Table4 {
+	/*padding-top: 10px;*/
+	/*padding-bottom: 10px;*/
+}
+
+#td2Table1 {
+	font-size: 18px;
+	padding-top: 10px;
+}

@@ -1,0 +1,234 @@
+ /* 
+    ====================================
+      Designed By : Infy SKY Team
+      Author      : Santosh Yadav
+    ====================================
+*/
+.skin-sky .main-header .navbar {
+  background-color: #3a84b1;
+
+}
+.skin-sky .main-header .navbar .nav > li > a {
+  color: #ffffff;
+}
+.skin-sky .main-header .navbar .nav > li > a:hover,
+.skin-sky .main-header .navbar .nav > li > a:active,
+.skin-sky .main-header .navbar .nav > li > a:focus,
+.skin-sky .main-header .navbar .nav .open > a,
+.skin-sky .main-header .navbar .nav .open > a:hover,
+.skin-sky .main-header .navbar .nav .open > a:focus,
+.skin-sky .main-header .navbar .nav > .active > a {
+  background: rgba(0, 0, 0, 0.1);
+  color: #f6f6f6;
+}
+.skin-sky .main-header .navbar .sidebar-toggle {
+  color: #ffffff;
+}
+.skin-sky .main-header .navbar .sidebar-toggle:hover {
+  color: #f6f6f6;
+  background: rgba(0, 0, 0, 0.1);
+}
+.skin-sky .main-header .navbar .sidebar-toggle {
+  color: #fff;
+}
+.skin-sky .main-header .navbar .sidebar-toggle:hover {
+  background-color: #3a84b1;
+  color: #ffffff;
+  border-bottom: 0 solid transparent;
+}
+@media (max-width: 767px) {
+  .skin-sky .main-header .navbar .dropdown-menu li.divider {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  .skin-sky .main-header .navbar .dropdown-menu li a {
+    color: #fff;
+  }
+  .skin-sky .main-header .navbar .dropdown-menu li a:hover {
+    background: #367fa9;
+  }
+}
+.skin-sky .main-header .logo {
+  background-color: #3a84b1;
+  color: #ffffff;
+  border-bottom: 0 solid transparent;
+}
+.skin-sky .main-header .logo:hover {
+  background-color: #fff;
+  border-color: #3a84b1;
+  color: #3a84b1;
+}
+.skin-sky .main-header li.user-header {
+  background-color: #0e2b3c85;
+}
+.skin-sky .content-header {
+  background: transparent;
+}
+.skin-sky .wrapper,
+.skin-sky .main-sidebar,
+.skin-sky .left-side {
+  background-color: #3a84b1;
+}
+.skin-sky .user-panel > .info,
+.skin-sky .user-panel > .info > a {
+  color: #fff;
+}
+.skin-sky .sidebar-menu > li.header {
+  background-color: #fff;
+  border-color: #00BCD4;
+  color: #00BCD4;
+  text-align: center;
+}
+.skin-sky .sidebar-menu > li > a {
+  border-left: 3px solid transparent;
+}
+.skin-sky .sidebar-menu > li:hover > a,
+.skin-sky .sidebar-menu > li.active > a {
+  background-color: #fff;
+  border-color: #00BCD4;
+  color: #3a84b1;
+
+}
+.skin-sky .sidebar-menu > li > .treeview-menu {
+  margin: 0 1px;
+  background: #2c3b41;
+}
+.skin-sky .sidebar a {
+  color: #fff;
+}
+.skin-sky .sidebar a:hover {
+  text-decoration: none;
+}
+.skin-sky .treeview-menu > li > a {
+  color: #8aa4af;
+}
+.skin-sky .treeview-menu > li.active > a,
+.skin-sky .treeview-menu > li > a:hover {
+  color: #ffffff;
+}
+.skin-sky .sidebar-form {
+  border-radius: 3px;
+  border: 1px solid #374850;
+  margin: 10px 10px;
+}
+.skin-sky .sidebar-form input[type="text"],
+.skin-sky .sidebar-form .btn {
+  box-shadow: none;
+  background-color: #374850;
+  border: 1px solid transparent;
+  height: 35px;
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+.skin-sky .sidebar-form input[type="text"] {
+  color: #666;
+  border-top-left-radius: 2px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 2px;
+}
+.skin-sky .sidebar-form input[type="text"]:focus,
+.skin-sky .sidebar-form input[type="text"]:focus + .input-group-btn .btn {
+  background-color: #fff;
+  color: #666;
+}
+.skin-sky .sidebar-form input[type="text"]:focus + .input-group-btn .btn {
+  border-left-color: #fff;
+}
+.skin-sky .sidebar-form .btn {
+  color: #999;
+  border-top-left-radius: 0;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 0;
+}
+.skin-sky.layout-top-nav .main-header > .logo {
+  background-color: #3c8dbc;
+  color: #ffffff;
+  border-bottom: 0 solid transparent;
+}
+.skin-sky.layout-top-nav .main-header > .logo:hover {
+  background-color: #3b8ab8;
+}
+
+@media (max-width: 900px) {
+
+  }
+
+@media (max-width: 768px) {
+
+  }
+
+@media (max-width: 479px) {
+  .actionBar {
+    text-align: none !important;
+  }
+  .search {
+    width: 0% !important;
+  }
+
+}
+
+#remark {
+        position: relative;
+        margin-left: 259px;
+        bottom: 18px;
+        font-size: 14px;
+        font-family: Merriweather;
+        color: initial;
+    }
+
+    #remarkText {
+        position: relative;
+        margin-left: 75px;
+
+    }
+
+    label{
+      font-family: 'Mate SC' !important;
+      font-size: 15px;
+    }
+
+    #selSchoolName1, #txtSchoolAddress1 {
+      font-family: 'Rokkitt';
+      font-size: 18px;
+    }
+
+    #txtName11, #txtDesignation11, #txtContactNo11, #txtEmailID11, #txtAddress11, #txtReference11, #txtName22, #txtDesignation22, #txtContactNo22, #txtEmailID22, #txtAddress22, #txtReference22, #txtName33, #txtDesignation33, #txtContactNo33, #txtEmailID33, #txtAddress33, #txtReference33, #txtName44, #txtDesignation44, #txtContactNo44, #txtEmailID44, #txtAddress44, #txtReference44 {
+      font-family: 'Rokkitt';
+      font-size: 18px;
+    }
+
+    #fileShowLink {
+      position: relative;
+      bottom: 26px;
+    }
+
+    #noFile {
+      position: relative;
+      bottom: 26px;
+    }
+
+    p {
+      margin: 0 0 0;
+    }
+
+    .border-grey{
+        border: 1px solid #ccc;
+      }
+
+      .btn-upload{
+          border: 1px solid #ccc;
+          width: 150px;
+          display: block;
+          border-top: 0;
+      }
+
+      .btn-upload1{
+          border: 1px solid #ccc;
+          width: 180px;
+          display: block;
+          border-top: 0;
+      }
+ 
+ 
